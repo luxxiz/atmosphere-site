@@ -3,36 +3,14 @@
   "source": "discord",
   "items": [
     {
-      "id": "a1574069068451815465",
+      "id": "a1574167633303965787",
       "title": "🌟 SERVER UPDATE 🌟",
       "body": "<p>New mod added. See ⁠📝｢changelog｣</p>",
       "text": "New mod added. See ⁠📝｢changelog｣",
-      "date": "2026-11-22T14:28:30.708000+00:00",
+      "date": "2026-11-22T21:00:10.400000+00:00",
       "edited": null,
       "author": "DoctorB",
-      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1574069068451815465",
-      "images": []
-    },
-    {
-      "id": "a1573728735537008861",
-      "title": "🌟 SERVER UPDATE 🌟",
-      "body": "<p>New mod added. See ⁠📝｢changelog｣</p>",
-      "text": "New mod added. See ⁠📝｢changelog｣",
-      "date": "2026-11-21T15:56:09.018000+00:00",
-      "edited": null,
-      "author": "DoctorB",
-      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1573728735537008861",
-      "images": []
-    },
-    {
-      "id": "a1573312880596488396",
-      "title": "🌟 SERVER UPDATE 🌟",
-      "body": "<p>New mod added. See ⁠📝｢changelog｣</p>",
-      "text": "New mod added. See ⁠📝｢changelog｣",
-      "date": "2026-11-20T12:23:41.474000+00:00",
-      "edited": null,
-      "author": "DoctorB",
-      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1573312880596488396",
+      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1574167633303965787",
       "images": []
     },
     {
@@ -330,6 +308,28 @@
       "edited": "2026-08-27T13:33:55.914000+00:00",
       "author": "DoctorB",
       "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1542527000722542612",
+      "images": []
+    },
+    {
+      "id": "a1541343202064470046",
+      "title": "📝 Changelog 24/08/2026",
+      "body": "<p>🟢  Mods updated:</p><ul><li>copycats-3.0.8+mc.1.21.1-neoforge.jar | Create: Copycats +</li><li>superbwarfare-0.8.9.1-hotfix-mc1.21.1-2b9980c9.jar | [SBW] Superb Warfare</li></ul><p>Published mod list V0.7 in #🧾how-to-join</p>",
+      "text": "🟢 Mods updated:\n\n- copycats-3.0.8+mc.1.21.1-neoforge.jar | Create: Copycats +\n\n- superbwarfare-0.8.9.1-hotfix-mc1.21.1-2b9980c9.jar | [SBW] Superb Warfare\n\nPublished mod list V0.7 in #🧾how-to-join",
+      "date": "2026-08-24T07:07:36.144000+00:00",
+      "edited": null,
+      "author": "DoctorB",
+      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1541343202064470046",
+      "images": []
+    },
+    {
+      "id": "a1540686809225232458",
+      "title": "Published mod list V0.6 in #🧾how-to-join",
+      "body": "",
+      "text": "",
+      "date": "2026-08-22T11:39:19.896000+00:00",
+      "edited": null,
+      "author": "DoctorB",
+      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1540686809225232458",
       "images": []
     }
   ]
