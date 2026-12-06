@@ -3,6 +3,28 @@
   "source": "discord",
   "items": [
     {
+      "id": "a1579152517801971773",
+      "title": "📌 Small update for tonight: the server opens at 20:00 CET (06 Dec 2026 19:00 UTC your time), and the opening event st…",
+      "body": "<p>📌 <strong>Small update for tonight:</strong> the server opens at <strong>20:00 CET</strong> (06 Dec 2026 19:00 UTC your time), and the <strong>opening event starts at 20:15 CET</strong> (06 Dec 2026 19:15 UTC your time).<br>That gives everyone 15 minutes to get in, so hop on a little early 😉</p>",
+      "text": "📌 Small update for tonight: the server opens at 20:00 CET (06 Dec 2026 19:00 UTC your time), and the opening event starts at 20:15 CET (06 Dec 2026 19:15 UTC your time).\nThat gives everyone 15 minutes to get in, so hop on a little early 😉",
+      "date": "2026-12-06T15:08:19.479000+00:00",
+      "edited": null,
+      "author": "Doc",
+      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1579152517801971773",
+      "images": []
+    },
+    {
+      "id": "a1579144950765846619",
+      "title": "⏰ Tonight's the night! Season 2 opens today at 20:00 CET (06 Dec 2026 19:00 UTC your time, 06 Dec 2026 19:00 UTC)",
+      "body": "<p>And we're not just flipping a switch: there'll be an <strong>opening event</strong> to kick off the season together 🎉 Be online at 20:00 so you don't miss it!</p><p>Get ATM10 <strong>8.6</strong> installed before then (not the latest version!) so you're not stuck downloading: <a href=\"https://eden-hosting.com/atmosphere/join.html\">https://eden-hosting.com/atmosphere/join.html</a></p><p>See you tonight ❤️</p>",
+      "text": "And we're not just flipping a switch: there'll be an opening event to kick off the season together 🎉 Be online at 20:00 so you don't miss it!\n\nGet ATM10 8.6 installed before then (not the latest version!) so you're not stuck downloading: https://eden-hosting.com/atmosphere/join.html\n\nSee you tonight ❤️",
+      "date": "2026-12-06T14:38:15.357000+00:00",
+      "edited": null,
+      "author": "Doc",
+      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1579144950765846619",
+      "images": []
+    },
+    {
       "id": "a1578840939684962384",
       "title": "Heyo guys! 👋",
       "body": "<p>It's finally happening: <strong>Season 2 starts tomorrow 06/12/2026</strong> 🎉</p><p>New world, still All the Mods 10 (version 8.6), and this time there are no extra mods to add by hand. Just install the plain pack from CurseForge and you're good to go.</p><p>There's a countdown on the website, keep an eye on it: the server address will show up there as soon as it hits zero 👀<br><a href=\"https://eden-hosting.com/atmosphere/\">https://eden-hosting.com/atmosphere/</a></p><p>If you want to be ready on time, install a fresh version of ATM10 <strong>8.6</strong> now. The steps are here: <a href=\"https://eden-hosting.com/atmosphere/join.html\">https://eden-hosting.com/atmosphere/join.html</a></p><p>Season 1 isn't going anywhere yet, it stays online until 01/01/2027, so you've got time to say goodbye to your bases.</p><p>Can't wait to see you all there ❤️</p>",
@@ -308,28 +330,6 @@
       "edited": null,
       "author": "Doc",
       "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1550477853941043231",
-      "images": []
-    },
-    {
-      "id": "a1542917862044336228",
-      "title": "📣 Ranks!📣",
-      "body": "<p>If you join today you will notice i've reimplemented ranks.</p><p>We currently have these ranks:</p><p>🟢 <strong>Recruit</strong> (given as soon as you start playing)<br>Possibility to set 1 home (standard)<br>Standard /home cooldown (10s)<br>Standard /back cooldown (30s)<br>Standard /rtp cooldown (10 minutes)<br>🔵 <strong>Member</strong> (given after 1 day of playtime)<br>Possibility to set 1 home (standard)<br>/home cooldown (5s)<br>/back cooldown (20s)<br>/rtp cooldown (7.5 minutes)</p><p>🟡  <strong>VIP</strong> (given after 1 week of playtime)<br>Possibility to set 2 homes<br>/home cooldown (0s)<br>/back cooldown (10s)<br>/rtp cooldown (5 minutes)</p><p>This is of course a first implementation of ranks.<br>More will follow<br>As always feel free to contact me for suggestions</p>",
-      "text": "If you join today you will notice i've reimplemented ranks.\n\nWe currently have these ranks:\n\n🟢 Recruit (given as soon as you start playing)\nPossibility to set 1 home (standard)\nStandard /home cooldown (10s)\nStandard /back cooldown (30s)\nStandard /rtp cooldown (10 minutes)\n🔵 Member (given after 1 day of playtime)\nPossibility to set 1 home (standard)\n /home cooldown (5s)\n/back cooldown (20s)\n/rtp co",
-      "date": "2026-08-28T15:24:44.339000+00:00",
-      "edited": "2026-08-28T15:26:18.401000+00:00",
-      "author": "Doc",
-      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1542917862044336228",
-      "images": []
-    },
-    {
-      "id": "a1542527000722542612",
-      "title": "📣 WE ARE CHANGING SERVER PROVIDER 📣",
-      "body": "<p>Soo, Mintserver is a good provider but so far it has been giving issues especially CPU wise. They offer \"unlimited\" ram but the CPU is limited and subject to high fee to upgrade.</p><p>We have found another provider that will grant us a complete dedicated CPU and 32GB of ram  which is plenty.(our server runs at 10 gigs normally)</p><p>The new server also has more SSD 100gb --&gt; 320GB</p><p>And all, for the same price!</p><p>Nothing should change for the players, except better experience.<br>I have moved the server to this provider since this afternoon but i will keep the other one for a couple of days just in case we have any issue.</p><p><strong>NEW SERVER IP: <u>e-ams-1.folium.host:25675</u></strong></p>",
-      "text": "Soo, Mintserver is a good provider but so far it has been giving issues especially CPU wise. They offer \"unlimited\" ram but the CPU is limited and subject to high fee to upgrade.\n\nWe have found another provider that will grant us a complete dedicated CPU and 32GB of ram which is plenty.(our server runs at 10 gigs normally)\n\nThe new server also has more SSD 100gb --> 320GB\n\nAnd all, for the same pr",
-      "date": "2026-08-27T13:31:35.738000+00:00",
-      "edited": "2026-08-27T13:33:55.914000+00:00",
-      "author": "Doc",
-      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1542527000722542612",
       "images": []
     }
   ]
