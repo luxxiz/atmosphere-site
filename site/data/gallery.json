@@ -3,6 +3,17 @@
   "source": "discord",
   "items": [
     {
+      "id": "g1580364571678482578-0",
+      "image": "media/gallery/g-a1580364571443593247.webp",
+      "thumb": "media/gallery/g-a1580364571443593247-thumb.webp",
+      "width": 1920,
+      "height": 1027,
+      "credit": "Doc",
+      "caption": "",
+      "date": "2026-12-09T23:24:35.642000+00:00",
+      "url": "https://discord.com/channels/1534353345651933317/1534571789886427197/1580364571678482578"
+    },
+    {
       "id": "g1579486249608151040-0",
       "image": "media/gallery/g-a1579486249251766333.webp",
       "thumb": "media/gallery/g-a1579486249251766333-thumb.webp",
@@ -650,17 +661,6 @@
       "caption": "lil bit of cinematic shots ;d",
       "date": "2026-08-16T11:21:04.750000+00:00",
       "url": "https://discord.com/channels/1534353345651933317/1534571789886427197/1538507888656523355"
-    },
-    {
-      "id": "g1536341664694796369-0",
-      "image": "media/gallery/g-a1536341664484954172.webp",
-      "thumb": "media/gallery/g-a1536341664484954172-thumb.webp",
-      "width": 1920,
-      "height": 1081,
-      "credit": "Red",
-      "caption": "",
-      "date": "2026-08-10T11:53:16.711000+00:00",
-      "url": "https://discord.com/channels/1534353345651933317/1534571789886427197/1536341664694796369"
     }
   ]
 }
