@@ -3,6 +3,17 @@
   "source": "discord",
   "items": [
     {
+      "id": "g1582939045779083356-0",
+      "image": "media/gallery/g-a1582939044940095488.webp",
+      "thumb": "media/gallery/g-a1582939044940095488-thumb.webp",
+      "width": 702,
+      "height": 660,
+      "credit": "jiffyquick™",
+      "caption": "Might not be the MOST efficient setup ever... but that's mekanism alloys and stuff automated 😄",
+      "date": "2026-12-17T01:54:38.099000+00:00",
+      "url": "https://discord.com/channels/1534353345651933317/1534571789886427197/1582939045779083356"
+    },
+    {
       "id": "g1582008059142607074-0",
       "image": "media/gallery/g-a1582008058958053427.webp",
       "thumb": "media/gallery/g-a1582008058958053427-thumb.webp",
@@ -650,17 +661,6 @@
       "caption": "",
       "date": "2026-08-28T16:25:44.537000+00:00",
       "url": "https://discord.com/channels/1534353345651933317/1534571789886427197/1542933214027452436"
-    },
-    {
-      "id": "g1542932824808497182-0",
-      "image": "media/gallery/g-a1542932824368349319.webp",
-      "thumb": "media/gallery/g-a1542932824368349319-thumb.webp",
-      "width": 1920,
-      "height": 1081,
-      "credit": "Red",
-      "caption": "",
-      "date": "2026-08-28T16:24:11.740000+00:00",
-      "url": "https://discord.com/channels/1534353345651933317/1534571789886427197/1542932824808497182"
     }
   ]
 }
