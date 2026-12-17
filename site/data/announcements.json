@@ -3,6 +3,17 @@
   "source": "discord",
   "items": [
     {
+      "id": "a1583171547324227627",
+      "title": "🛠️ Scheduled maintenance today at 18:30 CET (17 Dec 2026 17:30 UTC your time)",
+      "body": "<p>We are updating our servers to fix some security vulnerabilities. ATMosphere Season 2, the hub and the other servers will restart, and will be back online as soon as the update is complete, in about 20 minutes.</p><p>Thank you for your patience!</p>",
+      "text": "We are updating our servers to fix some security vulnerabilities. ATMosphere Season 2, the hub and the other servers will restart, and will be back online as soon as the update is complete, in about 20 minutes.\n\nThank you for your patience!",
+      "date": "2026-12-17T17:18:30.787000+00:00",
+      "edited": null,
+      "author": "Doc",
+      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1583171547324227627",
+      "images": []
+    },
+    {
       "id": "a1583120818186096652",
       "title": "Hello,",
       "body": "<p>I kindly ask to watch this video about AE2.</p><p>I think everyone can do their part to save server performance so that also in late game we can enjoy a good TPS.</p><p>Thanks @weito  for sharing.</p><p><a href=\"https://youtu.be/F-6Ni99gsCA\">https://youtu.be/F-6Ni99gsCA</a></p>",
@@ -319,17 +330,6 @@
       "edited": null,
       "author": "Doc",
       "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1554786111992238081",
-      "images": []
-    },
-    {
-      "id": "a1553322122582032466",
-      "title": "📝 Changelog 30/09/2026 (2:00 PM Server restart)",
-      "body": "<p>Introducing economy mods as a test keeping an eye open for any possible misuse/game boosting/progress skipping.</p><p>Wiki: <a href=\"https://github.com/Lightman314/LightmansCurrency/wiki\">https://github.com/Lightman314/LightmansCurrency/wiki</a></p><p>🔵 General info</p><p>There will be 6 coin tiers. (phisical items)</p><p>📝 Tiers:</p><p>copper<br>iron<br>gold<br>emerald<br>diamond<br>netherite</p><p>each coin is made with 10 coins of the previous tier<br>Example: 1 iron coin is 10 copper coins</p><p>Coins can be stored in wallets (curios slot), money chests or ATM (bank accounts)</p><p>Players can place phisical shops (vending machines or others) where they can sell or buy items.<br>it is possible to restock shops with machines</p><p>With these shops it will be possible to sell/buy items, armors, weapons, energy, fluids, tickets for areas and even sell or rent land.</p><p>🔴  Inflation (server taxes)</p><p>To control the quantity and thus the value of coins, there will not be an initial balance and the coins cannot be gathered in chests/looted from mobs and a server tax will be subtracted from the selling price of every sale.</p><p>Current server tax is set at 11%</p><p>The only source of new coins will be a server shop that will be created at spawn, it will sell copper coins at a price of 1 diamond for each coin.</p><p>By doing so, these are the values of the coins:</p><p>1 copper coin --&gt; 1 diamond<br>1 iron coin --&gt; 10 diamonds<br>1 gold coin --&gt; 100 diamonds<br>1 emerald coin --&gt; 1000 diamonds<br>1 diamond coin --&gt; 10.000 diamonds<br>1 netherite coin --&gt; 100.000 diamonds</p>",
-      "text": "Introducing economy mods as a test keeping an eye open for any possible misuse/game boosting/progress skipping. \n\nWiki: https://github.com/Lightman314/LightmansCurrency/wiki\n\n🔵 General info\n\nThere will be 6 coin tiers. (phisical items) \n\n📝 Tiers:\n\ncopper\niron\ngold\nemerald\ndiamond\nnetherite\n\neach coin is made with 10 coins of the previous tier\nExample: 1 iron coin is 10 copper coins\n\nCoins can be s",
-      "date": "2026-09-26T08:27:33.353000+00:00",
-      "edited": "2026-09-30T09:24:42.245000+00:00",
-      "author": "Doc",
-      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1553322122582032466",
       "images": []
     }
   ]
