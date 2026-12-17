@@ -3,6 +3,17 @@
   "source": "discord",
   "items": [
     {
+      "id": "a1583120818186096652",
+      "title": "Hello,",
+      "body": "<p>I kindly ask to watch this video about AE2.</p><p>I think everyone can do their part to save server performance so that also in late game we can enjoy a good TPS.</p><p>Thanks @weito  for sharing.</p><p><a href=\"https://youtu.be/F-6Ni99gsCA\">https://youtu.be/F-6Ni99gsCA</a></p>",
+      "text": "I kindly ask to watch this video about AE2.\n\nI think everyone can do their part to save server performance so that also in late game we can enjoy a good TPS.\n\nThanks @weito for sharing.\n\nhttps://youtu.be/F-6Ni99gsCA",
+      "date": "2026-12-17T13:56:56.018000+00:00",
+      "edited": null,
+      "author": "Doc",
+      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1583120818186096652",
+      "images": []
+    },
+    {
       "id": "a1582485444090789948",
       "title": "The new Eden Hosting website is live ✨",
       "body": "<p>We have rebuilt eden-hosting.com from top to bottom. Here is what you will find:</p><p>🧭 <strong>A tailored setup</strong>: a few questions about your server (game, players, priorities) and the site suggests the plan that suits it best, always open to changes.<br>🖥️ <strong>Try Eden Panel</strong>: a demo of the panel right on the page, to explore the console, files, mods, modpacks and backups before you start.<br>🎮 <strong>A page for every game</strong>, with a recommended setup for each one.<br>🌿 <strong>ATMosphere</strong> has a new look.<br>🌍 Everything available in <strong>Italian and English</strong>.</p><p>Sales will open Q1 2027: we will keep you posted here.<br>Feedback is always welcome, feel free to share it in this channel.</p><p>👉 <a href=\"https://eden-hosting.com\">https://eden-hosting.com</a></p>",
@@ -319,17 +330,6 @@
       "edited": "2026-09-30T09:24:42.245000+00:00",
       "author": "Doc",
       "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1553322122582032466",
-      "images": []
-    },
-    {
-      "id": "a1553112728346951825",
-      "title": "📝 Changelog 25/09/2026",
-      "body": "<p>Updated custom pack: Ver. 1.1</p><p>Further cleaning up unused mods, addition of autocrafting with AE2 for rechiseled/chipped blocks</p><p>🟢 Mods added:</p><p>rechiseledae-1.0.1-neoforge-mc1.21.1 -Rechiseled: Applied Energistics 2</p><p>🔴 Mods removed:</p><p>createframed-1.21.1-1.8.2 - Create: Framed</p><p>Known issue with rechiseledae.<br>When you put a crafting pattern in your inventory, ExtendedAE will try to get the pattern as it adds the possibility to view them by pressing P when hovering on them.<br>With these chisel patterns, it cannot recover it and print this message:</p><p>\"This pattern isn't supported by ExtendedAE, please report it to Github...etc..etc\"</p><p>The pattern will work fine in your AE2.<br>However, report to me any issue you may find.</p>",
-      "text": "Updated custom pack: Ver. 1.1\n\nFurther cleaning up unused mods, addition of autocrafting with AE2 for rechiseled/chipped blocks\n\n🟢 Mods added:\n\nrechiseledae-1.0.1-neoforge-mc1.21.1 -Rechiseled: Applied Energistics 2\n\n\n🔴 Mods removed:\n\ncreateframed-1.21.1-1.8.2 - Create: Framed\n\n\nKnown issue with rechiseledae.\nWhen you put a crafting pattern in your inventory, ExtendedAE will try to get the pattern",
-      "date": "2026-09-25T18:35:29.877000+00:00",
-      "edited": null,
-      "author": "Doc",
-      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1553112728346951825",
       "images": []
     }
   ]
