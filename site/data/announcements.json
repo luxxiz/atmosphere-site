@@ -3,6 +3,28 @@
   "source": "discord",
   "items": [
     {
+      "id": "a1584876405672644639",
+      "title": "🎄 Christmas at the ATMosphere hub",
+      "body": "<p><strong>First show: 23 Dec 2026 20:00 UTC</strong> (23 Dec 2026 20:00 UTC)<br>Then <strong>every hour, on the hour</strong>. <strong>Last show: 27 Dec 2026 23:00 UTC</strong></p><p><strong>✨ The show:</strong> four minutes of lights and music around the big tree. Be in the plaza a few minutes early and turn up the \"Jukebox/Note Blocks\" volume.</p><p><strong>🎁 The gift hunt:</strong> it opens right after the first show. 24 small gifts are hidden all over the hub, indoors, outdoors and on the airship. Find them all and you get <strong>your own figure</strong> on Season 2, with your skin. It can't be crafted, and the first three get a gold, iron or copper base.</p><p>The gift hunt closes right after the last show. To reach the hub type <code>/server hub</code>.<br>Happy holidays! 🎅</p>",
+      "text": "First show: 23 Dec 2026 20:00 UTC (23 Dec 2026 20:00 UTC)\nThen every hour, on the hour. Last show: 27 Dec 2026 23:00 UTC\n\n✨ The show: four minutes of lights and music around the big tree. Be in the plaza a few minutes early and turn up the \"Jukebox/Note Blocks\" volume.\n\n🎁 The gift hunt: it opens right after the first show. 24 small gifts are hidden all over the hub, indoors, outdoors and on the ai",
+      "date": "2026-12-22T10:13:00.692000+00:00",
+      "edited": "2026-12-22T10:15:06.872000+00:00",
+      "author": "Doc",
+      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1584876405672644639",
+      "images": []
+    },
+    {
+      "id": "a1584873619660734620",
+      "title": "✅ ATM10 8.8 is live!",
+      "body": "<p>The hub and Season 2 are back online on <strong>ATM10 8.8</strong>.</p><p><strong>Before you join, update your client to 8.8:</strong> in CurseForge open your ATM10 profile, click <strong>⋯ → Change Version</strong> and pick <strong>8.8</strong>. \"Mod mismatch\" means you are still on the old version.</p><p><strong>Two known issues of 8.8</strong></p><ul><li>Draconic items may look invisible: restart your game.</li><li>If an Ars Nouveau lectern crashes you, tell the staff: it has to be broken and placed again.</li></ul><p>Thanks for your patience, see you in game! 🎄</p>",
+      "text": "The hub and Season 2 are back online on ATM10 8.8.\n\nBefore you join, update your client to 8.8: in CurseForge open your ATM10 profile, click ⋯ → Change Version and pick 8.8. \"Mod mismatch\" means you are still on the old version.\n\nTwo known issues of 8.8\n• Draconic items may look invisible: restart your game.\n• If an Ars Nouveau lectern crashes you, tell the staff: it has to be broken and placed ag",
+      "date": "2026-12-22T10:01:56.455000+00:00",
+      "edited": null,
+      "author": "Doc",
+      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1584873619660734620",
+      "images": []
+    },
+    {
       "id": "a1584646409364439091",
       "title": "📢 Donor and Supporter ranks in game",
       "body": "<p>If you support ATMosphere on Ko-fi, your rank now shows in game too: the Donor or Supporter prefix in chat and Tab, plus <code>/hat</code> and <code>/nickname</code>.</p><p>Some of you tried to link your account before and got an error or nothing happened: that's fixed now, so <strong>please try again</strong>.</p><p><strong>How to get your rank in game</strong> (you only do this once)</p><ol><li><strong>Link Discord on Ko-fi.</strong> Ko-fi offers it right after you pay. Our Ko-fi bot then gives you the <strong>Donor</strong> or <strong>Supporter</strong> role here on Discord: check that you have it.</li><li><strong>Join Season 2</strong> (not the hub) and type <code>/discordverify</code>. A short code appears in chat.</li><li><strong>Here on Discord</strong>, type <code>/verify</code> followed by the code, for example <code>/verify 123456</code>, in any channel or in a DM to the bot. Use it straight away.</li><li><strong>Rejoin Season 2.</strong> Your prefix shows in chat and in Tab, and <code>/hat</code> and <code>/nickname</code> work.</li></ol><p>From then on your rank follows your Discord role: when a monthly membership ends, Supporter goes away and Donor stays.<br><strong>Not working?</strong> Check that you typed <code>/discordverify</code> on Season 2 and that you have the role on Discord. If Ko-fi didn't give you the role, ask in support and we'll add it.</p><p>Thank you to everyone who keeps the server running ❤️</p>",
@@ -308,28 +330,6 @@
       "edited": null,
       "author": "Doc",
       "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1556689609348358205",
-      "images": []
-    },
-    {
-      "id": "a1556530112076324867",
-      "title": "📣 Information 📣",
-      "body": "<p>There seems to be an issue with sophisticated backpacks where if you place the backpack in the world and change dimension/leave the server, data inside the backpack will be deleted and it will turn back into a basic backpack with no upgrades.</p><p>The author of the mod released a fix already which i will try to implement as soon as possible as players have experienced this issue.</p><p>If this happened to you, please contact me as i may be able to recover it via commands.</p><p>For the moment, please avoid placing backpacks woth valuable items.</p>",
-      "text": "There seems to be an issue with sophisticated backpacks where if you place the backpack in the world and change dimension/leave the server, data inside the backpack will be deleted and it will turn back into a basic backpack with no upgrades.\n\nThe author of the mod released a fix already which i will try to implement as soon as possible as players have experienced this issue.\n\nIf this happened to ",
-      "date": "2026-10-05T04:54:57.650000+00:00",
-      "edited": null,
-      "author": "Doc",
-      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1556530112076324867",
-      "images": []
-    },
-    {
-      "id": "a1556396622882144277",
-      "title": "📣 Information 📣",
-      "body": "<p>If you're having issues with getting disconnected when interacting with any type of trader (Wandering Trader etc). Make sure you install \"MoreJS\" to your client.</p><p>MoreJS-NeoForge-1.21.1-0.16.0.jar - MoreJS - <a href=\"https://www.curseforge.com/minecraft/mc-mods/morejs\">https://www.curseforge.com/minecraft/mc-mods/morejs</a></p>",
-      "text": "If you're having issues with getting disconnected when interacting with any type of trader (Wandering Trader etc). Make sure you install \"MoreJS\" to your client.\n\nMoreJS-NeoForge-1.21.1-0.16.0.jar - MoreJS - https://www.curseforge.com/minecraft/mc-mods/morejs",
-      "date": "2026-10-04T20:04:31.346000+00:00",
-      "edited": "2026-10-04T20:52:24.193000+00:00",
-      "author": "luxxiz",
-      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1556396622882144277",
       "images": []
     }
   ]
