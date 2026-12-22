@@ -3,6 +3,28 @@
   "source": "discord",
   "items": [
     {
+      "id": "a1584646409364439091",
+      "title": "📢 Donor and Supporter ranks in game",
+      "body": "<p>If you support ATMosphere on Ko-fi, your rank now shows in game too: the Donor or Supporter prefix in chat and Tab, plus <code>/hat</code> and <code>/nickname</code>.</p><p>Some of you tried to link your account before and got an error or nothing happened: that's fixed now, so <strong>please try again</strong>.</p><p><strong>How to get your rank in game</strong> (you only do this once)</p><ol><li><strong>Link Discord on Ko-fi.</strong> Ko-fi offers it right after you pay. Our Ko-fi bot then gives you the <strong>Donor</strong> or <strong>Supporter</strong> role here on Discord: check that you have it.</li><li><strong>Join Season 2</strong> (not the hub) and type <code>/discordverify</code>. A short code appears in chat.</li><li><strong>Here on Discord</strong>, type <code>/verify</code> followed by the code, for example <code>/verify 123456</code>, in any channel or in a DM to the bot. Use it straight away.</li><li><strong>Rejoin Season 2.</strong> Your prefix shows in chat and in Tab, and <code>/hat</code> and <code>/nickname</code> work.</li></ol><p>From then on your rank follows your Discord role: when a monthly membership ends, Supporter goes away and Donor stays.<br><strong>Not working?</strong> Check that you typed <code>/discordverify</code> on Season 2 and that you have the role on Discord. If Ko-fi didn't give you the role, ask in support and we'll add it.</p><p>Thank you to everyone who keeps the server running ❤️</p>",
+      "text": "If you support ATMosphere on Ko-fi, your rank now shows in game too: the Donor or Supporter prefix in chat and Tab, plus /hat and /nickname.\n\nSome of you tried to link your account before and got an error or nothing happened: that's fixed now, so please try again.\n\nHow to get your rank in game (you only do this once)\n1. Link Discord on Ko-fi. Ko-fi offers it right after you pay. Our Ko-fi bot then",
+      "date": "2026-12-21T18:59:05.299000+00:00",
+      "edited": null,
+      "author": "Doc",
+      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1584646409364439091",
+      "images": []
+    },
+    {
+      "id": "a1584642552626413619",
+      "title": "📢 ATM10 8.8 update – Tuesday 22 December, 10:00 CET (22 Dec 2026 09:00 UTC)",
+      "body": "<p>Season 2 and the hub will be offline for about one hour while we update to <strong>All the Mods 10 – 8.8</strong>.</p><p><strong>What you need to do</strong></p><ul><li>Update your client to ATM10 <strong>8.8</strong> in CurseForge before joining again: 8.7 clients won't be able to connect.</li></ul><p><strong>Good to know</strong></p><ul><li>The mug from Merrymaking is removed by the pack, so any mugs will disappear.</li></ul><p>We'll post here as soon as everything is back online. Thanks for your patience! 🌿</p>",
+      "text": "Season 2 and the hub will be offline for about one hour while we update to All the Mods 10 – 8.8.\n\nWhat you need to do\n• Update your client to ATM10 8.8 in CurseForge before joining again: 8.7 clients won't be able to connect.\n\nGood to know\n• The mug from Merrymaking is removed by the pack, so any mugs will disappear.\n\nWe'll post here as soon as everything is back online. Thanks for your patience!",
+      "date": "2026-12-21T18:43:45.781000+00:00",
+      "edited": null,
+      "author": "Doc",
+      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1584642552626413619",
+      "images": []
+    },
+    {
       "id": "a1583171547324227627",
       "title": "🛠️ Scheduled maintenance today at 18:30 CET (17 Dec 2026 17:30 UTC your time)",
       "body": "<p>We are updating our servers to fix some security vulnerabilities. ATMosphere Season 2, the hub and the other servers will restart, and will be back online as soon as the update is complete, in about 20 minutes.</p><p>Thank you for your patience!</p>",
@@ -159,8 +181,8 @@
     {
       "id": "a1567933586156298412",
       "title": "🌟 SERVER UPDATE 🌟",
-      "body": "<p>New mod added from next restart. See #📝｢changelog｣</p>",
-      "text": "New mod added from next restart. See #📝｢changelog｣",
+      "body": "<p>New mod added from next restart. See #channel</p>",
+      "text": "New mod added from next restart. See #channel",
       "date": "2026-11-05T16:08:17.737000+00:00",
       "edited": null,
       "author": "Doc",
@@ -170,8 +192,8 @@
     {
       "id": "a1567794634787389521",
       "title": "🌟 SERVER UPDATE 🌟",
-      "body": "<blockquote><br>📦 The server is now running on <strong>ATM 8.5</strong>!<br><br>🔍 <em>Want to see what's new?</em> Head over to #📝｢changelog｣ for the full changelog.</blockquote>",
-      "text": "📦 The server is now running on ATM 8.5!\n🔍 Want to see what's new? Head over to #📝｢changelog｣ for the full changelog.",
+      "body": "<blockquote><br>📦 The server is now running on <strong>ATM 8.5</strong>!<br><br>🔍 <em>Want to see what's new?</em> Head over to #channel for the full changelog.</blockquote>",
+      "text": "📦 The server is now running on ATM 8.5!\n🔍 Want to see what's new? Head over to #channel for the full changelog.",
       "date": "2026-11-05T06:56:09.149000+00:00",
       "edited": null,
       "author": "Doc",
@@ -308,28 +330,6 @@
       "edited": "2026-10-04T20:52:24.193000+00:00",
       "author": "luxxiz",
       "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1556396622882144277",
-      "images": []
-    },
-    {
-      "id": "a1555599416029880371",
-      "title": "📝 Changelog 02/10/2026",
-      "body": "<p>We got two new channels #⛏️｢ingame-chat｣  and #🎆｢ingame-events｣</p><p>You will be able to chat from discord to minecraft and from minecraft to discord through #⛏️｢ingame-chat｣ .</p><p>You will be able to see server events like server startup, restart, stop and player joining/leaving on #🎆｢ingame-events｣</p><p>After 8:00 PM restart, im adding back superbwarfare.</p><p>🟢 Mods added:</p><p>superbwarfare-0.8.9.2-mc1.21.1-c22d98c2.jar - [SWB] Superb warfare</p>",
-      "text": "We got two new channels #⛏️｢ingame-chat｣ and #🎆｢ingame-events｣ \n\nYou will be able to chat from discord to minecraft and from minecraft to discord through #⛏️｢ingame-chat｣ .\n\nYou will be able to see server events like server startup, restart, stop and player joining/leaving on #🎆｢ingame-events｣ \n\nAfter 8:00 PM restart, im adding back superbwarfare.\n\n🟢 Mods added:\n\nsuperbwarfare-0.8.9.2-mc1.21.1-c22",
-      "date": "2026-10-02T15:16:42.421000+00:00",
-      "edited": "2026-10-02T15:57:10.389000+00:00",
-      "author": "Doc",
-      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1555599416029880371",
-      "images": []
-    },
-    {
-      "id": "a1554786111992238081",
-      "title": "Diamonds are \"easy\" to get with farms but it can be a good scale as we can use them for lower tier items, scaling the…",
-      "body": "<p>Diamonds are \"easy\" to get with farms but it can be a good scale as we can use them for lower tier items, scaling them for high tier items.</p><p>A general idea of what items may be worth:</p><p>1 stack of construction blocks may be valued at 1 copper coin<br>1 stack of redstone may be worth 2-3 copper coins<br>an high end item like a meka suit may require up to 500 netherite coins, meaning it is easy to get values of millions of diamonds without making cheap items too costly</p><p>Remember the economy will be player driven so in the end it is you that will make the prices, knowing that each copper coin costs you 1 diamond, each netherite coin costs you 100.000 diamonds.</p><p>Please keep in mind i'm adding these mods to check possibilities as anticipated in general chat.<br>Feel free to let me know what you think.</p><p>🟢 Mods added:</p><p>lightmanscurrency-1.21-2.3.0.5.jar -- Lightman's Currency<br>lctech-1.21-0.2.2.7.jar -- Lightman's Currency Tech<br>lcompat-1.21-0.1.2a.jar -- Lcompat</p>",
-      "text": "Diamonds are \"easy\" to get with farms but it can be a good scale as we can use them for lower tier items, scaling them for high tier items.\n\nA general idea of what items may be worth:\n\n1 stack of construction blocks may be valued at 1 copper coin\n1 stack of redstone may be worth 2-3 copper coins\nan high end item like a meka suit may require up to 500 netherite coins, meaning it is easy to get valu",
-      "date": "2026-09-30T09:24:55.628000+00:00",
-      "edited": null,
-      "author": "Doc",
-      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1554786111992238081",
       "images": []
     }
   ]
