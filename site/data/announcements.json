@@ -3,6 +3,17 @@
   "source": "discord",
   "items": [
     {
+      "id": "a1585346612463665276",
+      "title": "A new spawn, and a quest book of our own",
+      "body": "<p>Season 2 has a brand new spawn, much bigger than the old one. Type <code>/spawn</code> and have a look around.</p><p><strong>At the spawn</strong></p><ul><li>Your stats, a stats duel and a showcase for your best item</li><li>A games pavilion: Echo, Colour Floor, Simon Says, Mimic and Musical Chairs</li><li>The Climb, a timed jump course with its own leaderboard</li><li>The riddle of the week: read the stone, find the place</li><li>The jeweller, with items you can only make on this server</li><li>The Hall of Fame, the leaderboards and a gallery of creatures</li></ul><p><strong>In the quest book: two new groups</strong></p><ul><li><strong>ATMosphere</strong>: things to do only here, the jeweller, seasons, riddles and The Hard Way. Many of them give a trophy made just for that quest, each with its own sound.</li><li><strong>Creature Album</strong>: 410 creatures to hunt and collect as display cases for your base.</li></ul><p><strong>For Donors and Supporters</strong>: the Herald's Pendant. <strong>For Supporters</strong>: your own display case and trails.</p><p>Nothing to download. If something looks wrong, tell us in the support channel.</p>",
+      "text": "Season 2 has a brand new spawn, much bigger than the old one. Type /spawn and have a look around.\n\nAt the spawn\n- Your stats, a stats duel and a showcase for your best item\n- A games pavilion: Echo, Colour Floor, Simon Says, Mimic and Musical Chairs\n- The Climb, a timed jump course with its own leaderboard\n- The riddle of the week: read the stone, find the place\n- The jeweller, with items you can ",
+      "date": "2026-12-23T17:21:26.727000+00:00",
+      "edited": null,
+      "author": "Doc",
+      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1585346612463665276",
+      "images": []
+    },
+    {
       "id": "a1585226333917548646",
       "title": "🎄 The Christmas show starts earlier!",
       "body": "<p>The first show is <strong>today at 23 Dec 2026 17:15 UTC</strong> (23 Dec 2026 17:15 UTC), not at 21:00 CET.</p><p><strong>23 Dec 2026 17:05 UTC</strong> Season 2 restarts and everyone lands at the hub. A ten-minute countdown starts in the sky over the big tree.<br><strong>23 Dec 2026 17:15 UTC</strong> The show begins: four minutes of lights and music. Turn up the \"Jukebox/Note Blocks\" volume!<br><strong>Right after the show</strong> Season 2 opens again and the <strong>gift hunt</strong> begins.</p><p>Season 2 stays closed until the show is over, so come and watch it with us in the plaza.<br>Then a show <strong>every hour</strong>, until 27 Dec 2026 23:00 UTC. 🎅</p>",
@@ -319,17 +330,6 @@
       "edited": "2026-10-16T14:13:06.055000+00:00",
       "author": "Doc",
       "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1560638997179662357",
-      "images": []
-    },
-    {
-      "id": "a1559100084166197340",
-      "title": "📣 Information 📣",
-      "body": "<p>Please notice the world  lower height limit will change from Y - 320 to Y-64 on wednesday 14/10/26 during 14:00 restart</p><p>This will allow us to free a good part of the server's resources and improve the TPS as we now have more active players.</p><p>This will have a few implications:</p><ul><li>everything below Y -64 will be erased</li><li>there won't be a bedrock layer anymore in already generated chunks, i can eventually fix this with world edit or command blocks but it will take some time</li><li>there will be some weird generation gaps between already generated chunks and new ones</li></ul><p>For the moment, we will leave the high limit to + 620 as it doesn't impact performance as much (mostly just air)</p><p>🔴 <strong>If you have any structure/farm/machine below Y-64 please consider moving it above that level so that we will be ready for the change. </strong><br><strong>Please also consider that Y-64 itself will need to be free to be replaced with bedrock, make sure any block you place starts from -63</strong></p>",
-      "text": "Please notice the world lower height limit will change from Y - 320 to Y-64 on wednesday 14/10/26 during 14:00 restart\n\nThis will allow us to free a good part of the server's resources and improve the TPS as we now have more active players.\n\nThis will have a few implications:\n\n- everything below Y -64 will be erased\n\n- there won't be a bedrock layer anymore in already generated chunks, i can event",
-      "date": "2026-10-12T07:07:06.744000+00:00",
-      "edited": "2026-10-12T07:09:40.627000+00:00",
-      "author": "Doc",
-      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1559100084166197340",
       "images": []
     }
   ]
