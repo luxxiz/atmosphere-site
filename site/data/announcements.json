@@ -3,6 +3,17 @@
   "source": "discord",
   "items": [
     {
+      "id": "a1586021675143536723",
+      "title": "🏙️ New spawn, and a city to build together!",
+      "body": "<p>The Season 2 spawn is brand new: one big building, with a theme for each wing.</p><ul><li><strong>North:</strong> games, The Climb and the seasons</li><li><strong>East:</strong> the jeweller, the case workshop and the creature album upstairs</li><li><strong>West:</strong> server stats and the Hall of Fame</li><li><strong>South:</strong> the city map and City Works</li></ul><p>🔨 <strong>ATMosphere City</strong><br>Outside, a whole city is waiting to be built by all of us, one project at a time.</p><ol><li>Go to <strong>City Works</strong> at spawn and check what the open project needs.</li><li>Bring the materials there, or to the crate at the building site.</li><li>When a stage is full, it builds itself, block by block.</li></ol><p>First project: <strong>Town Square</strong>.</p><p>Spotted something odd? Tell us here. Thank you to everyone who already did! 💛</p>",
+      "text": "The Season 2 spawn is brand new: one big building, with a theme for each wing.\n• North: games, The Climb and the seasons\n• East: the jeweller, the case workshop and the creature album upstairs\n• West: server stats and the Hall of Fame\n• South: the city map and City Works\n\n🔨 ATMosphere City\nOutside, a whole city is waiting to be built by all of us, one project at a time.\n1. Go to City Works at spaw",
+      "date": "2026-12-25T14:03:54.212000+00:00",
+      "edited": null,
+      "author": "Doc",
+      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1586021675143536723",
+      "images": []
+    },
+    {
       "id": "a1585346612463665276",
       "title": "A new spawn, and a quest book of our own",
       "body": "<p>Season 2 has a brand new spawn, much bigger than the old one. Type <code>/spawn</code> and have a look around.</p><p><strong>At the spawn</strong></p><ul><li>Your stats, a stats duel and a showcase for your best item</li><li>A games pavilion: Echo, Colour Floor, Simon Says, Mimic and Musical Chairs</li><li>The Climb, a timed jump course with its own leaderboard</li><li>The riddle of the week: read the stone, find the place</li><li>The jeweller, with items you can only make on this server</li><li>The Hall of Fame, the leaderboards and a gallery of creatures</li></ul><p><strong>In the quest book: two new groups</strong></p><ul><li><strong>ATMosphere</strong>: things to do only here, the jeweller, seasons, riddles and The Hard Way. Many of them give a trophy made just for that quest, each with its own sound.</li><li><strong>Creature Album</strong>: 410 creatures to hunt and collect as display cases for your base.</li></ul><p><strong>For Donors and Supporters</strong>: the Herald's Pendant. <strong>For Supporters</strong>: your own display case and trails.</p><p>Nothing to download. If something looks wrong, tell us in the support channel.</p>",
@@ -319,17 +330,6 @@
       "edited": "2026-10-25T20:08:04.168000+00:00",
       "author": "luxxiz",
       "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1564007132515274833",
-      "images": []
-    },
-    {
-      "id": "a1560638997179662357",
-      "title": "📝 Changelog 16/10/2026",
-      "body": "<p>📣 📣 UPDATED TO ATM 8.3📣 📣</p><p>HOW TO UPDATE:</p><ol><li>GO IN THE VERSION TAB</li><li>ONLY CLICK THE \"DOWNLOAD\" ICON AND WAIT FOR CURSEFORGE TO UPDATE ATM10</li></ol><p>Updated custom pack: Ver. 1.6</p><p>🟢 Mods updated:</p><p>Effortless Building: Sophisticated (Enhanced Fork) --&gt; Sophisticated Building 5.0.2 - NeoForge 1.21-1.21.1</p><p>Lightman's Currency --&gt; lightmanscurrency-1.21-2.3.0.6.jar</p>",
-      "text": "📣 📣 UPDATED TO ATM 8.3📣 📣 \n\nHOW TO UPDATE:\n\n1) GO IN THE VERSION TAB\n\n2) ONLY CLICK THE \"DOWNLOAD\" ICON AND WAIT FOR CURSEFORGE TO UPDATE ATM10\n\n\nUpdated custom pack: Ver. 1.6\n\n\n🟢 Mods updated:\n\nEffortless Building: Sophisticated (Enhanced Fork) --> Sophisticated Building 5.0.2 - NeoForge 1.21-1.21.1\n\nLightman's Currency --> lightmanscurrency-1.21-2.3.0.6.jar",
-      "date": "2026-10-16T13:02:12.198000+00:00",
-      "edited": "2026-10-16T14:13:06.055000+00:00",
-      "author": "Doc",
-      "url": "https://discord.com/channels/1534353345651933317/1534472805410930728/1560638997179662357",
       "images": []
     }
   ]
